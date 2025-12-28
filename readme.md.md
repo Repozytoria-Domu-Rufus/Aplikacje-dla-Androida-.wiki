@@ -14,15 +14,14 @@ Obudowa pionowa:
 
 Wykończenie: 			Szary młotkowy (Quartz Hammertone) - odporny na 					uszkodzenia i maskujący rysy.
 Mobilność: 			Klatka posiada kółka.
-# 🟡 Linki do portali ogólnopolskich
 
-| LINK | OPIS |
-| :--- | :--- |
-| [OLX.pl](https://www.olx.pl) | **Priorytet 1.** Największy zasięg w kategorii "Zwierzęta". Użyj słowa "Woliera" w tytule. |
-| [Allegro](https://allegrolokalnie.pl) | Najbezpieczniejszy wybór dla kupującego (ochrona Allegro). Najlepiej wystawić jako "Odbiór osobisty". |
-| [Sprzedajemy](https://sprzedajemy.pl) | Szybka publikacja, brak prowizji od sprzedaży, dobry zasięg SEO. |
-| [Gratka](https://gratka.pl) | Klasyczny portal ogłoszeniowy, często odwiedzany przez starsze pokolenie hodowców. |
-| [Agrogielda](https://www.agrogielda.pl) | Portal specjalistyczny, przydatny przy dotarciu do osób szukających solidnego sprzętu hodowlanego. |
+| Główna |  Profil  | Dodaj  | Aktywne  |
+| ------------ | ------------ | ------------ | ------------ |
+| [OLX](http://olx.pl "OLX") | [Profil](olx.pl/myaccount/profile/ "Profil") | [Dodaj](HTTPS://olx.pl/adding "Dodaj") | [Aktywne](HTTPS://olx.pl/mojolx "Aktywne") |
+| [DD Toruń](https://ddtorun.pl/pl/9_ogloszenia "DD Toruń") | [Profil](https://ddtorun.pl/pl/26_moje-konto "Profil") | [Dodaj](https://ddtorun.pl/pl/334_dodaj-ogloszenie "Dodaj") | BRAK |
+| [Tablica](https://tablica.com/ "Tablica") | Profil | Dodaj | Aktywne |
+|  | Profil | Dodaj | Aktywne |
+
 
 
 # 🟡 Formularz ogłoszeniowy
